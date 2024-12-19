@@ -9,6 +9,7 @@ Kafka is a distributed event streaming platform used to build real-time data pip
 
 * For detailed information on how to install Kafka, visit our [[Kafka Installation Guide](https://github.com/ajay3003/doc/wiki/Kafka-Insallation-Guide)].
 * To learn more about the flow of events in an event-driven application using Kafka, refer to the [[Information Flow in Kafka Event-Driven Application](https://github.com/ajay3003/doc/wiki/kafka#information-flow-in-kafka-event-driven-application)].
+* [[Kafka Setup Overview](https://github.com/ajay3003/doc/wiki/Kafka-Setup-Overview)].
 
 ### 2. **Other Topics**
 - **API Development**: Best practices and guidelines.
