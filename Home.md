@@ -7,7 +7,7 @@ Welcome to the Anand home page! This is your go-to resource for everything you n
 ### 1. **Kafka**
 Kafka is a distributed event streaming platform used to build real-time data pipelines and streaming applications. It is highly scalable and allows for high throughput messaging.
 
-For detailed information on how to install Kafka, visit our [[Kafka Installation Guide](https://github.com/ajay3003/doc/wiki/Kafka-Insallation-Guide)](link-to-kafka-installation-page).
+For detailed information on how to install Kafka, visit our [[Kafka Installation Guide](https://github.com/ajay3003/doc/wiki/Kafka-Insallation-Guide)].
 
 ### 2. **Other Topics**
 - **API Development**: Best practices and guidelines.
