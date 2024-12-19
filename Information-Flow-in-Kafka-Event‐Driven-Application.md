@@ -1,11 +1,11 @@
-### **Information Flow in Kafka Event-Driven Application**
+## **Information Flow in Kafka Event-Driven Application**
 
-#### **1. Configuration Setup**
+### **1. Configuration Setup**
 - **Source**: The `appsettings.json` file contains the configuration details, such as the Kafka broker (`BootstrapServers`) and the topic to use (`Topic`).
 - **Flow**: At startup, the application reads these settings using `IConfiguration` and injects them into the application via Dependency Injection (DI).
 - **Target**: The `KafkaSettings` model, which is shared across producer and consumer services.
 
-#### **2. Message Production (Producer Service)**
+### **2. Message Production (Producer Service)**
 - **Trigger**: The `Worker` background service periodically generates a message to send.
 - **Flow**:
   1. The **producer service** (`KafkaProducerService`) uses Kafka settings like `BootstrapServers` and `Topic` to connect to Kafka.
@@ -13,12 +13,12 @@
   3. It sends this message to Kafka using the `Produce` method of the Kafka producer client.
 - **Target**: Kafka stores the message in the specified **topic** (e.g., `test-topic`).
 
-#### **3. Kafka Broker**
+### **3. Kafka Broker**
 - **Role**: Kafka acts as the **central message bus**. It stores messages in the specified topic, ensuring they are available for consumption by other components.
 - **Flow**:
   - Kafka maintains the message in the topic until a consumer acknowledges it or it expires (based on Kafka’s configuration).
 
-#### **4. Message Consumption (Consumer Service)**
+### **4. Message Consumption (Consumer Service)**
 - **Trigger**: The `Worker` background service runs the consumer in a separate task to listen for incoming messages.
 - **Flow**:
   1. The **consumer service** (`KafkaConsumerService`) uses Kafka settings to subscribe to the topic.
@@ -28,7 +28,7 @@
 
 ---
 
-### **Information Flow Summary**
+## **Information Flow Summary**
 1. **Input Configuration**: Settings like Kafka broker address and topic name are read from `appsettings.json` and injected into the producer and consumer.
 2. **Producer Action**: The producer generates and sends a message to Kafka.
 3. **Kafka Action**: Kafka receives the message and stores it in the topic.
@@ -36,7 +36,7 @@
 
 ---
 
-### **Example Flow**
+## **Example Flow**
 1. **Producer**:
    - Sends a message: `"Message at 2024-12-19 10:15:00"`
    - Kafka stores this message in the `test-topic`.
@@ -63,7 +63,7 @@
 
 ---
 
-### **What is happening "under the hood"?**
+## **What is happening "under the hood"?**
 - **Producer**: Creates a connection to Kafka using the `BootstrapServers` and serializes the message.
 - **Kafka**: Manages the topic as a queue and stores the serialized messages until consumed.
 - **Consumer**: Connects to Kafka using the same broker address and subscribes to the topic, deserializing and processing messages as they arrive.
