@@ -14,3 +14,21 @@
 ## Container Network Architecture
 ![image](https://github.com/user-attachments/assets/2e15679b-5971-4cfc-9e22-98197fda3360)
 
+## Container Details
+### ZooKeeper
+* Manages Kafka cluster state
+* Handles broker coordination
+
+### Kafka
+* Message broker
+* Handles pub/sub messaging
+
+### SEQ
+* Collects logs
+* Provides monitoring dashboard
+
+### Application
+* Produces messages
+* Consumes messages
+* Sends metrics to SEQ
+
