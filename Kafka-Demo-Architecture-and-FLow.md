@@ -11,4 +11,6 @@
 ## Network Structure:
 ![image](https://github.com/user-attachments/assets/34862ad5-ce2f-45c5-b756-2075abf8690f)
 
+## Container Network Architecture
+![image](https://github.com/user-attachments/assets/2e15679b-5971-4cfc-9e22-98197fda3360)
 
