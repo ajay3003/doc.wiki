@@ -1,5 +1,20 @@
 # 📦 Complete Process Flow: Shopify + Odoo + QR Code Integration
 
+## 🏬 Inventory Setup in Odoo  
+Before processing any orders, **Odoo inventory must be set up**:  
+1. **Product catalog synced** (_OdooService_)  
+   - Shopify product listings are imported into Odoo.  
+2. **Stock levels updated** (_InventoryService_)  
+   - Shopify and Odoo inventory levels are matched.  
+3. **Warehouses & locations configured**  
+   - Storage locations are mapped for fulfillment.  
+4. **Pricing and tax rules applied**  
+   - Pricing is aligned between Shopify and Odoo.  
+5. **Stock availability checked**  
+   - The system verifies sufficient stock before allowing sales.  
+
+---
+
 ## 🛒 Order Creation  
 1. **Shopify order received via API** (_ShopifyService_)  
    - Order details are fetched from Shopify.  
@@ -61,6 +76,7 @@
 
 ## 🔗 **Related Pages**  
 - [🔄 Shopify Order Sync](../Shopify-Order-Sync)  
+- [🏬 Odoo Inventory Setup](../Odoo-Inventory-Setup)  
 - [📦 Odoo Order Management](../Odoo-Order-Management)  
 - [📊 Inventory Updates](../Inventory-Updates)  
 - [📜 QR Code Processing](../QR-Code-Processing)  
