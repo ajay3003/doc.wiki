@@ -1,23 +1,70 @@
-Here's the complete process flow:
+# 📦 Complete Process Flow: Shopify + Odoo + QR Code Integration
 
-Order Creation
-Shopify order received via API (ShopifyService)
-QR code generated with order details (QRCodeGenerator)
-QR code printed for package (PrintService)
-Order synced to Odoo (OdooService)
-Inventory updated in Odoo
-Package Preparation
-Staff prepares items
-QR code attached to package
-Package marked ready (PackageService)
-Status updated in Odoo
-Dispatch Process
-Staff scans QR code (QRCodeScanner)
-System validates order data (DispatchService)
-Updates Odoo status
-Records dispatch time
-Updates inventory
-QR Code Management
-Processed QR codes moved to archive
-Maintains audit trail
-Enables order tracking
+## 🛒 Order Creation  
+1. **Shopify order received via API** (_ShopifyService_)  
+   - Order details are fetched from Shopify.  
+2. **QR code generated with order details** (_QRCodeGenerator_)  
+   - QR code is created containing order ID, customer details, and items.  
+3. **QR code printed for package** (_PrintService_)  
+   - The generated QR code is printed as a label.  
+4. **Order synced to Odoo** (_OdooService_)  
+   - The order details are sent to Odoo for processing.  
+5. **Inventory updated in Odoo**  
+   - Stock levels are adjusted in Odoo based on ordered items.  
+
+---
+
+## 📦 Package Preparation  
+1. **Staff prepares items**  
+   - The fulfillment team gathers the order items.  
+2. **QR code attached to package**  
+   - The printed QR code is physically affixed to the package.  
+3. **Package marked ready** (_PackageService_)  
+   - The package is marked as ready for dispatch in the system.  
+4. **Status updated in Odoo**  
+   - Odoo order status is updated accordingly.  
+
+---
+
+## 🚚 Dispatch Process  
+1. **Staff scans QR code** (_QRCodeScanner_)  
+   - The QR code is scanned using a handheld scanner or mobile device.  
+2. **System validates order data** (_DispatchService_)  
+   - Order details are verified for accuracy.  
+3. **Updates Odoo status**  
+   - The order status is updated to "Dispatched" in Odoo.  
+4. **Records dispatch time**  
+   - The system logs the timestamp of dispatch.  
+5. **Updates inventory**  
+   - Odoo inventory is recalculated after dispatch.  
+
+---
+
+## 🔍 QR Code Management  
+1. **Processed QR codes moved to archive**  
+   - Scanned QR codes are archived for record-keeping.  
+2. **Maintains audit trail**  
+   - Logs are maintained for compliance and tracking.  
+3. **Enables order tracking**  
+   - Order history can be accessed for customer support and analytics.  
+
+---
+
+## 🛠️ **Technology Stack**  
+- **C# & .NET 8** – Backend development  
+- **Shopify API** – Fetch and manage orders  
+- **Odoo API (XML-RPC/JSON-RPC)** – Sync orders and inventory  
+- **ZXing.Net (QR Code Processing)** – Generate and scan QR codes  
+- **System.Drawing.Common** – Handle QR code images  
+
+---
+
+## 🔗 **Related Pages**  
+- [🔄 Shopify Order Sync](../Shopify-Order-Sync)  
+- [📦 Odoo Order Management](../Odoo-Order-Management)  
+- [📊 Inventory Updates](../Inventory-Updates)  
+- [📜 QR Code Processing](../QR-Code-Processing)  
+
+---
+
+**Last Updated:** _{{timestamp}}_  
